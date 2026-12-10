@@ -1,0 +1,35 @@
+[
+    {
+        "id":  "sample-backpack",
+        "type":  "found",
+        "name":  "Blue Backpack",
+        "description":  "Medium-sized backpack with black straps.",
+        "location":  "Central Library",
+        "date":  "2026-12-10",
+        "category":  "bags",
+        "photo":  null,
+        "created_at":  "2026-12-10T10:11:48.925870+00:00"
+    },
+    {
+        "id":  "sample-phone",
+        "type":  "found",
+        "name":  "Black Smartphone",
+        "description":  "Black phone found near a classroom.",
+        "location":  "Block A, Room 204",
+        "date":  "2026-12-09",
+        "category":  "electronics",
+        "photo":  null,
+        "created_at":  "2026-12-09T10:11:48.925964+00:00"
+    },
+    {
+        "id":  "sample-id-card",
+        "type":  "found",
+        "name":  "Student ID Card",
+        "description":  "Student identity card found on campus.",
+        "location":  "College Cafeteria",
+        "date":  "2026-12-08",
+        "category":  "id-cards",
+        "photo":  null,
+        "created_at":  "2026-12-08T10:11:48.926307+00:00"
+    }
+]

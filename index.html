@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindIt - AI Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <a href="#" class="logo">Find<span>It</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#items">Browse Items</a>
+            <a href="#how-it-works">How It Works</a>
+        </nav>
+
+        <a href="#report" class="nav-button">Report an Item</a>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="tag">AI-POWERED LOST & FOUND</span>
+
+                <h1>Lost something?<br>
+                    <span>Let's find it.</span>
+                </h1>
+
+                <p>
+                    Lost your belongings on campus? Our smart matching
+                    platform connects lost items with the people who
+                    found them. Your next reunion starts here.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#report" class="primary-button">
+                        Report Lost Item
+                    </a>
+                    <a href="#items" class="secondary-button">
+                        Browse Found Items
+                    </a>
+                </div>
+
+                <div class="stats">
+                    <div>
+                        <h3 id="items-reported">0</h3>
+                        <p>Items Reported</p>
+                    </div>
+                    <div>
+                        <h3 id="items-reunited">0</h3>
+                        <p>Items Reunited</p>
+                    </div>
+                    <div>
+                        <h3>AI</h3>
+                        <p>Smart Matching</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="visual-icon">🎒</div>
+                    <span class="status found">FOUND ITEM</span>
+                    <h3>Blue College Backpack</h3>
+                    <p>📍 Central Library</p>
+                    <p>🕒 Today, 10:30 AM</p>
+                    <div class="match-label">
+                        ✨ AI can help identify possible matches
+                    </div>
+                </div>
+                <div class="floating-icon">🔍</div>
+                <div class="floating-note">Find what matters.</div>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section class="search-section" id="items">
+            <div>
+                <h2>Find Your Belongings</h2>
+                <p>Search through reported lost and found items.</p>
+            </div>
+
+            <form class="search-bar" id="search-form">
+                <input
+                    type="search"
+                    name="search"
+                    placeholder="Search for a phone, bag, ID card..."
+                    aria-label="Search items"
+                >
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <!-- Category Filters -->
+        <section class="categories">
+            <button class="category active" type="button" data-category="">All Items</button>
+            <button class="category" type="button" data-category="electronics">📱 Electronics</button>
+            <button class="category" type="button" data-category="bags">🎒 Bags</button>
+            <button class="category" type="button" data-category="id-cards">🪪 ID Cards</button>
+            <button class="category" type="button" data-category="books">📚 Books</button>
+            <button class="category" type="button" data-category="accessories">⌚ Accessories</button>
+        </section>
+
+        <!-- Items Section -->
+        <section class="items-section" id="item-list">
+            <div class="section-heading">
+                <div>
+                    <h2>Recently Reported Items</h2>
+                    <p>Items reported by people on campus.</p>
+                </div>
+                <a href="#report">Report an item →</a>
+            </div>
+
+            <div class="item-grid" id="item-grid" aria-live="polite"></div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-section" id="how-it-works">
+            <div class="section-title">
+                <span class="tag">SIMPLE & SMART</span>
+                <h2>How FindIt Works</h2>
+                <p>Three simple steps to reunite you with your belongings.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-icon">📝</div>
+                    <h3>01. Report an Item</h3>
+                    <p>Submit a description, photo, time, and location.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-icon">🤖</div>
+                    <h3>02. Smart AI Matching</h3>
+                    <p>AI compares reports and identifies possible matches.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-icon">🤝</div>
+                    <h3>03. Recover Your Item</h3>
+                    <p>Verify ownership and coordinate a safe handover.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Report Form -->
+        <section class="report-section" id="report">
+            <div class="report-content">
+                <span class="tag">LET'S REUNITE</span>
+                <h2>Lost something?<br>Tell us about it.</h2>
+                <p>
+                    Give us the details. Your report can help us
+                    identify potential matches.
+                </p>
+            </div>
+
+            <form class="report-form" id="report-form" enctype="multipart/form-data">
+                <label for="report-type">What would you like to report?</label>
+                <select id="report-type" name="report-type" required>
+                    <option value="">Choose report type</option>
+                    <option value="lost">I lost an item</option>
+                    <option value="found">I found an item</option>
+                </select>
+
+                <label for="item-name">Item name</label>
+                <input
+                    type="text"
+                    id="item-name"
+                    name="item-name"
+                    placeholder="e.g. Blue backpack"
+                    required
+                >
+
+                <label for="description">Description</label>
+                <textarea
+                    id="description"
+                    name="description"
+                    placeholder="Describe the item and its distinctive features"
+                    rows="3"
+                    required
+                ></textarea>
+
+                <label for="location">Location</label>
+                <input
+                    type="text"
+                    id="location"
+                    name="location"
+                    placeholder="e.g. College library"
+                    required
+                >
+
+                <label for="item-date">Date</label>
+                <input
+                    type="date"
+                    id="item-date"
+                    name="item-date"
+                    required
+                >
+
+                <label for="item-photo">Item photo (optional)</label>
+                <input
+                    type="file"
+                    id="item-photo"
+                    name="item-photo"
+                    accept="image/*"
+                >
+
+                <button type="submit" class="primary-button submit-button">
+                    Submit Report
+                </button>
+
+                <p class="form-note" id="form-message" aria-live="polite">
+                    Reports are saved to the FindIt listing.
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#home" class="logo">Find<span>It</span></a>
+        <p>Helping belongings find their way home.</p>
+        <p>© 2026 FindIt | AI-Powered Lost & Found</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
